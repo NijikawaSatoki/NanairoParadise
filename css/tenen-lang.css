@@ -306,4 +306,30 @@
     font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
 }
 
+/* ====== Zhuzuri ====== */
+
+/* Zhuzuri alphabet */
+.zhuzuri-aelfab-zhuzuri {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Zhur alphabet */
+.zhuzuri-aelfab-zhur {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+    color: red;
+}
+
+/* proposed revised Zhur alphabet */
+.zhuzuri-aelfab-zhur-dznjo {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+    color: orange;
+}
+
+/* Zuges alphabet */
+.zhuzuri-aelfab-zughesh {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+    font-variant: small-caps;
+    color: red;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
