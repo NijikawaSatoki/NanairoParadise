@@ -30,4 +30,42 @@
     font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
 }
 
+/* ====== Abkhaz ====== */
+
+.abkhaz {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Pre-1996 orthography */
+.abkhaz-pre-1996-spelling {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+    color: red;
+}
+
+/* Georgian script */
+.abkhaz-georgian-script {
+    font-family: 'DejaVu Sans', 'Arial Unicode MS', 'Sylfaen', 'Noto Sans Georgian', sans-serif;
+    color: red;
+}
+
+/* ISO 9 romanization */
+.abkhaz-iso-9-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* TITUS romanization */
+.abkhaz-titus-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Chirikba romanization */
+.abkhaz-chirikba-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Wiktionary's romanization (based on Chirikba) */
+.abkhaz-wiktionary-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
