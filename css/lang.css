@@ -231,4 +231,24 @@
     font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
 }
 
+/* ====== Azerbaijani ====== */
+
+/* Latin alphabet (Azerbaijan) */
+.azerbaijani-latin-alphabet {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Perso-Arabic script (Iran) */
+.south-azerbaijani-perso-arabic-script {
+    font-family: 'Noto Naskh Arabic UI', 'Noto Naskh Arabic', 'Iranian Sans', 'Tahoma', 'Microsoft Sans Serif', 'Arial Unicode MS', sans-serif;
+    font-size: 105%;
+    direction: rtl;
+    unicode-bidi: isolate;
+}
+
+/* Cyrillic alphabet (Dagestan) */
+.azerbaijani-cyrillic-alphabet {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
