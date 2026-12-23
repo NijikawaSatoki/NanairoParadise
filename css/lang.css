@@ -210,4 +210,25 @@
     font-family: 'NewComputerModern10Mono', 'Courier Prime', 'Courier New', 'Courier', 'Consolas', 'Lucida Console', 'Lucida Sans Typewriter', 'Lucida Typewriter', monospace;
 }
 
+/* ====== Assamese ====== */
+
+.assamese {
+    font-family: 'Bangla Sangam MN', 'UniBangla', 'Code2000', 'Likhan', 'UT Bengali Dhaka', 'Vrinda', 'Noto Sans Bengali', sans-serif;
+    font-size: 105%;
+}
+
+/* ISO 15919 romanization */
+.assamese-iso-15919-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+.assamese-7-bit-iso-15919-romanization {
+    font-family: 'NewComputerModern10Mono', 'Courier Prime', 'Courier New', 'Courier', 'Consolas', 'Lucida Console', 'Lucida Sans Typewriter', 'Lucida Typewriter', monospace;
+}
+
+/* Phonetic romanization */
+.assamese-phonetic-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
