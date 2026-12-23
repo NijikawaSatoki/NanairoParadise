@@ -111,4 +111,20 @@
     font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
 }
 
+/* ====== Arabic ====== */
+
+/* ------ Modern Standard Arabic ------ */
+
+.modern-standard-arabic {
+    font-family: 'Noto Naskh Arabic UI', 'Noto Naskh Arabic', 'Iranian Sans', 'Tahoma', 'Microsoft Sans Serif', 'Arial Unicode MS', sans-serif;
+    font-size: 105%;
+    direction: rtl;
+    unicode-bidi: isolate;
+}
+
+/* ISO 233-2 romanization */
+.modern-standard-arabic-iso-233-2-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
