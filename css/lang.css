@@ -19,4 +19,15 @@
     word-break: keep-all;
 }
 
+/* ====== Abaza ====== */
+
+.abaza {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* TITUS romanization */
+.abaza-titus-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
