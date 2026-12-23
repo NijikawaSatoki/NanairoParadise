@@ -4,4 +4,21 @@
  *
  */
 
+/* ====== Abvalese ====== */
+
+/* UIDUL Transcription Alphabet (UTA) */
+.abvalese-uidul-transcription-alphabet {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* UTA ASCII representation */
+.abvalese-uidul-transcription-alphabet-ascii {
+    font-family: 'NewComputerModern10Mono', 'Courier Prime', 'Courier New', 'Courier', 'Consolas', 'Lucida Console', 'Lucida Sans Typewriter', 'Lucida Typewriter', monospace;
+}
+
+/* Vali alphabet */
+.abvalese-vali-alphabet {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
