@@ -179,4 +179,35 @@
     font-family: 'NewComputerModern10Mono', 'Courier Prime', 'Courier New', 'Courier', 'Consolas', 'Lucida Console', 'Lucida Sans Typewriter', 'Lucida Typewriter', monospace;
 }
 
+/* ------ Western Armenian ------ */
+
+.western-armenian {
+    font-family: 'GHEA Grapalat', 'Mshtakan', 'Arial', 'Segoe UI', 'Tahoma', 'Arian AMU', 'DejaVu Sans', sans-serif;
+}
+
+/* ISO 9985 romanization */
+.western-armenian-iso-9985-romanizaton {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Hübschmann–Meillet romanization */
+.western-armenian-huebschmann-meillet-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* BGN/PCGN romanization */
+.western-armenian-bgn-pcgn-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* Library of Congress romanization */
+.western-armenian-library-of-congress-romanization {
+    font-family: 'Arimo', 'Linux Biolinum', 'Kurinto Sans', 'Arial', 'Noto Sans', sans-serif;
+}
+
+/* ASCII romanization */
+.western-armenian-ascii-romanization {
+    font-family: 'NewComputerModern10Mono', 'Courier Prime', 'Courier New', 'Courier', 'Consolas', 'Lucida Console', 'Lucida Sans Typewriter', 'Lucida Typewriter', monospace;
+}
+
 /* >>>>>> END OF FILE <<<<<< */
